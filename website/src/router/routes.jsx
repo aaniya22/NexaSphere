@@ -9,6 +9,7 @@ const MembershipPage = lazy(() => import('../pages/membership/MembershipPage'));
 const ActivitiesPage = lazy(() => import('../pages/activities/ActivitiesPage'));
 const ActivityDetailPage = lazy(() => import('../pages/activities/ActivityDetailPage'));
 const EventsPage = lazy(() => import('../pages/events/EventsPage'));
+const RevenueDashboardPage = lazy(() => import('../pages/monitoring/RevenueDashboardPage'));
 const EventDetailPage = lazy(() => import('../pages/events/EventDetailPage'));
 const EventPlanningPage = lazy(() => import('../pages/events/EventPlanningPage'));
 const AboutPage = lazy(() => import('../pages/about/AboutPage'));
